@@ -1,0 +1,23 @@
+Heart Rate
+Sleep Hours Per Day
+Physical Activity Days Per Week
+Age
+Cholesterol
+Diabetes
+Family History
+Smoking
+Obesity
+Alcohol Consumption
+Exercise Hours Per Week
+Previous Heart Problems
+Medication Use
+Stress Level
+Sedentary Hours Per Day
+Income
+BMI
+Triglycerides
+BP_Systolic
+BP_Diastolic
+Sex_Male
+Diet_Healthy
+Diet_Unhealthy

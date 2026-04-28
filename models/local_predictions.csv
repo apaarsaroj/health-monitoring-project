@@ -1,0 +1,5 @@
+Heart Rate,Sleep Hours Per Day,Physical Activity Days Per Week,Age,Cholesterol,Diabetes,Family History,Smoking,Obesity,Alcohol Consumption,Exercise Hours Per Week,Previous Heart Problems,Medication Use,Stress Level,Sedentary Hours Per Day,Income,BMI,Triglycerides,BP_Systolic,BP_Diastolic,Sex_Male,Diet_Healthy,Diet_Unhealthy,Heart Attack Risk,Risk Score,Risk Status
+90.0,7.06,2,67,208,0,0,1,0,0,4.168188835442079,0,0,9,6.6150014529140595,261404,31.2512327252954,286,146,77,True,False,False,0,0.269674,LOW_RISK
+92.0,6.86,3,71,374,1,1,1,1,1,8.251995072165778,0,0,4,7.227338314321001,163066,32.48534524081809,523,138,101,True,False,False,0,0.6272027,HIGH_RISK
+92.0,6.07,2,20,145,1,0,1,1,0,16.868302239450017,0,0,5,11.348786873498993,25086,35.80990131909641,790,122,92,True,False,False,0,0.8740325,HIGH_RISK
+83.0,6.27,2,21,324,1,0,0,0,0,2.0783529861178884,1,1,9,9.463425838029828,235282,28.176570683909873,587,137,82,False,True,False,0,0.8706954,HIGH_RISK
