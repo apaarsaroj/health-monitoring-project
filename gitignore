@@ -1,0 +1,38 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Data files (too large for GitHub)
+sample_data/heart_attack_prediction_dataset.csv
+sample_data/weekly_aggregated.csv
+simulated_vitals.csv
+
+# Model artifacts
+models/xgboost_heart_model.json
+models/local_predictions.csv
+models/feature_list.txt
+
+# AWS credentials
+.env
+*.pem
+*.key
+
+# macOS
+.DS_Store
+.AppleDouble
+
+# IDE
+.vscode/
+.idea/
